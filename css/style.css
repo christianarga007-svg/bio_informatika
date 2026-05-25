@@ -1,0 +1,201 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+transition:0.5s;
+overflow-x:hidden;
+}
+
+.light-mode{
+background:#f1f5f9;
+color:#111827;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#111827;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.light-mode nav{
+background:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+}
+
+.light-mode nav a{
+color:black;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+#modeToggle{
+background:#38bdf8;
+border:none;
+padding:10px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(to right,#1e3a8a,#7e22ce);
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+}
+
+.btn{
+background:#38bdf8;
+padding:12px 20px;
+border-radius:10px;
+color:white;
+text-decoration:none;
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.light-mode .card{
+background:white;
+color:black;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+input,button{
+padding:12px;
+margin:10px;
+border:none;
+border-radius:10px;
+}
+
+button{
+background:#38bdf8;
+color:white;
+cursor:pointer;
+}
+
+#hasilDNA,#hasilAlignment,#hasilQuiz,#chatOutput,#fastaOutput{
+margin-top:20px;
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+.light-mode #hasilDNA,
+.light-mode #hasilAlignment,
+.light-mode #hasilQuiz,
+.light-mode #chatOutput,
+.light-mode #fastaOutput{
+background:white;
+color:black;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111827;
+}
+
+.protein-container{
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+.protein{
+width:50px;
+height:50px;
+background:#38bdf8;
+border-radius:50%;
+animation:bounce 1s infinite alternate;
+}
+
+@keyframes bounce{
+from{transform:translateY(0);}
+to{transform:translateY(-30px);}
+}
+
+.dna-bg{
+position:fixed;
+width:100%;
+height:100%;
+background-image:linear-gradient(transparent 95%,rgba(255,255,255,0.05) 100%);
+z-index:-1;
+animation:moveDNA 20s linear infinite;
+}
+
+@keyframes moveDNA{
+from{transform:translateY(0);}
+to{transform:translateY(-100px);}
+}
+
+@media(max-width:768px){
+nav{
+flex-direction:column;
+}
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+.hero h1{
+font-size:40px;
+}
+}

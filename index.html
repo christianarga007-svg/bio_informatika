@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BioInfoWeb</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dna-bg"></div>
+
+<nav>
+    <div class="logo">BioInfoWeb</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#materi">Materi</a></li>
+        <li><a href="#simulasi">Simulasi DNA</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#protein">Protein</a></li>
+        <li><a href="#chatbot">AI Chatbot</a></li>
+    </ul>
+
+    <button id="modeToggle">🌙</button>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>BIOINFORMATIKA</h1>
+        <p>Website Interaktif Pembelajaran Bioinformatika</p>
+        <a href="#materi" class="btn">Mulai Belajar</a>
+    </div>
+</section>
+
+<section id="materi">
+    <h2>Materi Bioinformatika</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>DNA</h3>
+            <p>DNA menyimpan informasi genetik makhluk hidup.</p>
+        </div>
+
+        <div class="card">
+            <h3>RNA</h3>
+            <p>RNA membantu proses sintesis protein.</p>
+        </div>
+
+        <div class="card">
+            <h3>BLAST</h3>
+            <p>Tool untuk mencocokkan sequence biologis.</p>
+        </div>
+
+        <div class="card">
+            <h3>GenBank</h3>
+            <p>Database sequence DNA dan RNA.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="simulasi">
+    <h2>Simulasi DNA</h2>
+
+    <input type="text" id="dnaInput" placeholder="Masukkan DNA">
+
+    <button onclick="analisisDNA()">Analisis DNA</button>
+
+    <div id="hasilDNA"></div>
+
+    <h3>Upload File FASTA</h3>
+
+    <input type="file" id="fastaFile">
+
+    <button onclick="uploadFASTA()">Upload FASTA</button>
+
+    <div id="fastaOutput"></div>
+</section>
+
+<section id="alignment">
+    <h2>DNA Alignment</h2>
+
+    <input type="text" id="seq1" placeholder="Sequence 1">
+    <input type="text" id="seq2" placeholder="Sequence 2">
+
+    <button onclick="alignmentDNA()">Bandingkan</button>
+
+    <div id="hasilAlignment"></div>
+</section>
+
+<section id="quiz">
+    <h2>Quiz Bioinformatika</h2>
+
+    <div class="quiz-box">
+
+        <p>Apa fungsi bioinformatika?</p>
+
+        <button onclick="cekJawaban('a')">Menggambar Protein</button>
+
+        <button onclick="cekJawaban('b')">Menganalisis Data Biologis</button>
+
+        <button onclick="cekJawaban('c')">Membuat Game</button>
+
+        <div id="hasilQuiz"></div>
+
+        <h3>Leaderboard</h3>
+
+        <input type="text" id="namaPlayer" placeholder="Nama">
+
+        <button onclick="simpanSkor()">Simpan Skor</button>
+
+        <ul id="leaderboard"></ul>
+
+    </div>
+</section>
+
+<section id="protein">
+    <h2>Visualisasi Protein</h2>
+
+    <div class="protein-container">
+        <div class="protein"></div>
+        <div class="protein"></div>
+        <div class="protein"></div>
+        <div class="protein"></div>
+        <div class="protein"></div>
+    </div>
+</section>
+
+<section id="chatbot">
+    <h2>AI Chatbot Bioinformatika</h2>
+
+    <div class="chat-box">
+        <input type="text" id="chatInput" placeholder="Tanya sesuatu...">
+        <button onclick="chatbot()">Kirim</button>
+
+        <div id="chatOutput"></div>
+    </div>
+</section>
+
+<section id="database">
+    <h2>Database Concept</h2>
+
+    <div class="card">
+        <p>
+            Untuk database asli, project dapat dikembangkan menggunakan:
+            MySQL + PHP atau Firebase.
+        </p>
+
+<pre>
+CREATE TABLE dna_data(
+id INT AUTO_INCREMENT PRIMARY KEY,
+sequence TEXT,
+gc_content FLOAT
+);
+</pre>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 BioInfoWeb</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
